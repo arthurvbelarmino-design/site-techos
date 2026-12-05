@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechOS | Soluções Digitais para o seu Negócio</title>
+    <meta name="description" content="Criação de sites, sistemas de gestão (ERP), controle de caixa e automação para pequenas e médias empresas.">
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- CABEÇALHO -->
+    <header id="header">
+        <div class="container header-container">
+            <a href="#" class="logo">TechOS<span>.</span></a>
+            
+            <nav class="nav-desktop">
+                <a href="#solucoes">Soluções</a>
+                <a href="#para-quem">Para quem é</a>
+                <a href="#processo">Como Trabalhamos</a>
+                <a href="#empresa">A Empresa</a>
+                <a href="https://wa.me/5511999999999" class="btn-principal-nav" target="_blank">Fale Conosco</a>
+            </nav>
+
+            <div class="menu-mobile-icon" onclick="toggleMenu()">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+        
+        <div class="menu-mobile" id="menu-mobile">
+            <a href="#solucoes" onclick="toggleMenu()">Soluções</a>
+            <a href="#para-quem" onclick="toggleMenu()">Para quem é</a>
+            <a href="#processo" onclick="toggleMenu()">Como Trabalhamos</a>
+            <a href="#empresa" onclick="toggleMenu()">A Empresa</a>
+            <a href="https://wa.me/5511999999999" class="btn-principal-nav" style="text-align:center; margin-top: 10px;" target="_blank">Fale Conosco</a>
+        </div>
+    </header>
+
+    <!-- SEÇÃO HERO (Institucional) -->
+    <section id="inicio" class="hero">
+        <div class="hero-glow"></div>
+        <div class="container hero-content fade-in">
+            <span class="badge-hero"><i class="fa-solid fa-rocket"></i> Tecnologia para pequenos negócios</span>
+            <h1>Nós criamos a tecnologia que o seu negócio precisa para <span class="destaque">crescer.</span></h1>
+            <p>Da criação de sites profissionais a sistemas de gestão sob medida. A TechOS desenvolve as ferramentas para você parar de perder tempo com papelada e focar no que importa: vender.</p>
+            <div class="hero-botoes">
+                <a href="#solucoes" class="btn-principal">Conhecer Soluções <i class="fa-solid fa-arrow-down"></i></a>
+                <a href="#para-quem" class="btn-secundario">Para qual negócio?</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOLUÇÕES (O que fazemos) -->
+    <section id="solucoes" class="solucoes">
+        <div class="container fade-in">
+            <h2 class="titulo-secao">O que a TechOS desenvolve</h2>
+            <p class="subtitulo">Sistemas prontos e sites personalizados para a realidade do seu comércio.</p>
+            
+            <div class="grid-solucoes">
+                <!-- Solução 1 -->
+                <div class="card-solucao">
+                    <div class="icone-solucao"><i class="fa-solid fa-globe"></i></div>
+                    <h3>Sites e Vitrines</h3>
+                    <p>Criação de sites institucionais e catálogos online para pequenas lojas, restaurantes e prestadores de serviço.</p>
+                </div>
+                
+                <!-- Solução 2 -->
+                <div class="card-solucao">
+                    <div class="icone-solucao"><i class="fa-solid fa-desktop"></i></div>
+                    <h3>Gestão e Caixa</h3>
+                    <p>Sistemas para controle de vendas, fluxo de caixa e cadastro de clientes para barbearias, lojas e mercados.</p>
+                </div>
+
+                <!-- Solução 3 -->
+                <div class="card-solucao destaque">
+                    <div class="badge-card">Nosso Sistema</div>
+                    <div class="icone-solucao"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+                    <h3>TechOS Assistência</h3>
+                    <p>O nosso ERP especializado para assistências técnicas. Controle de Ordens de Serviço, termos e WhatsApp.</p>
+                    <a href="https://app.techos.tec.br" class="link-solucao" target="_blank">Acessar Sistema <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PARA QUEM É (Segmentos) -->
+    <section id="para-quem" class="para-quem">
+        <div class="container fade-in">
+            <h2 class="titulo-secao">Soluções para o seu segmento</h2>
+            <p class="subtitulo">Entendemos a dor do seu negócio antes de escrever a primeira linha de código.</p>
+            
+            <div class="grid-segmentos">
+                <div class="card-segmento">
+                    <i class="fa-solid fa-scissors"></i>
+                    <h4>Barbearias</h4>
+                    <p>Agendamento, comissão e cadastro.</p>
+                </div>
+                <div class="card-segmento">
+                    <i class="fa-solid fa-store"></i>
+                    <h4>Lojas e Varejo</h4>
+                    <p>Controle de caixa e estoque.</p>
+                </div>
+                <div class="card-segmento">
+                    <i class="fa-solid fa-mobile-screen-button"></i>
+                    <h4>Assistências</h4>
+                    <p>Ordens de Serviço e laudos.</p>
+                </div>
+                <div class="card-segmento">
+                    <i class="fa-solid fa-burger"></i>
+                    <h4>Comércio Local</h4>
+                    <p>Cardápios e sites de apresentação.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- COMO TRABALHAMOS (Processo) -->
+    <section id="processo" class="processo">
+        <div class="container fade-in">
+            <h2 class="titulo-secao">Como tiramos a sua ideia do papel</h2>
+            <div class="passos-processo">
+                <div class="passo-proc">
+                    <span class="num-proc">01</span>
+                    <h3>Conversa</h3>
+                    <p>Entendemos como o seu negócio funciona hoje e onde estão os gargalos.</p>
+                </div>
+                <div class="passo-proc">
+                    <span class="num-proc">02</span>
+                    <h3>Proposta</h3>
+                    <p>Desenhamos a solução e enviamos um orçamento transparente e sem letras miúdas.</p>
+                </div>
+                <div class="passo-proc">
+                    <span class="num-proc">03</span>
+                    <h3>Entrega</h3>
+                    <p>Desenvolvemos, testamos com você e colocamos o sistema ou site no ar.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <!-- SEÇÃO A EMPRESA -->
+    <section id="empresa" class="empresa">
+        <div class="container fade-in">
+            <div class="empresa-header">
+                <span class="badge-hero">Nossa História</span>
+                <h2>Nascemos dentro de uma assistência técnica.</h2>
+                <p class="historia-texto">
+                    Observando o dia a dia do meu pai, vi de perto o quanto a falta de uma ferramenta simples fazia ele perder tempo, anotar tudo em papéis e, às vezes, deixar passar detalhes importantes. 
+                    <br><br>
+                    Percebi que essa não era a realidade só dele, mas de milhares de pequenos comércios. Foi aí que decidi usar a programação para criar um sistema de verdade, feito por quem conhece a realidade do balcão. Hoje, queremos levar essa mesma solução para barbearias, lojas e qualquer negócio que queira sair do papel e se profissionalizar.
+                </p>
+            </div>
+
+            <!-- MISSÃO, VISÃO E VALORES -->
+            <div class="mvv-grid">
+                <div class="mvv-card">
+                    <div class="mvv-icon"><i class="fa-solid fa-bullseye"></i></div>
+                    <h3>Nossa Missão</h3>
+                    <p>Tirar o pequeno empreendedor da dependência de planilhas e cadernos. Construímos sistemas e sites simples, que resolvem a dor de quem está no balcão todos os dias, devolvendo ao dono do negócio o tempo para focar no que realmente importa: vender e crescer.</p>
+                </div>
+                <div class="mvv-card">
+                    <div class="mvv-icon"><i class="fa-solid fa-eye"></i></div>
+                    <h3>Nossa Visão</h3>
+                    <p>Ser a primeira opção de quem tem um comércio local e quer se profissionalizar. Queremos que, quando um negócio precisar de tecnologia, pense na TechOS não como uma empresa distante, mas como uma parceira de confiança, que cresce junto.</p>
+                </div>
+                <div class="mvv-card">
+                    <div class="mvv-icon"><i class="fa-solid fa-gem"></i></div>
+                    <h3>Nossos Valores</h3>
+                    <ul class="lista-valores">
+                        <li><i class="fa-solid fa-check"></i> <span><strong>Tecnologia que resolve:</strong> Ferramentas que funcionam no dia a dia, sem complicação.</span></li>
+                        <li><i class="fa-solid fa-check"></i> <span><strong>Compromisso real:</strong> Tratamos o seu negócio com o mesmo cuidado que você trata.</span></li>
+                        <li><i class="fa-solid fa-check"></i> <span><strong>Honestidade:</strong> Preço justo, prazo real e suporte que responde.</span></li>
+                        <li><i class="fa-solid fa-check"></i> <span><strong>Parceria:</strong> Não só entregamos código, queremos ver o seu negócio crescer.</span></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="empresa-cta">
+                <a href="https://wa.me/5511969531212" class="btn-principal" target="_blank">Vamos conversar sobre o seu projeto?</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section class="cta-final">
+        <div class="container fade-in">
+            <h2>Pronto para modernizar o seu comércio?</h2>
+            <p>Converse com a gente sem compromisso e descubra qual solução é ideal para você.</p>
+            <a href="https://wa.me/5511969531212" class="btn-principal" target="_blank">Chamar no WhatsApp</a>
+        </div>
+    </section>
+
+    <!-- RODAPÉ -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-logo">
+                <h2>TechOS<span>.</span></h2>
+                <p>Tecnologia que impulsiona pequenos negócios.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Soluções</h4>
+                <a href="#solucoes">Criação de Sites</a>
+                <a href="#solucoes">Sistemas de Gestão</a>
+                <a href="https://app.techos.tec.br" target="_blank">TechOS Assistência</a>
+            </div>
+            <div class="footer-links">
+                <h4>A Empresa</h4>
+                <a href="#empresa">Sobre Nós</a>
+                <a href="#processo">Como Trabalhamos</a>
+                <a href="#">Termos de Uso</a>
+            </div>
+            <div class="footer-social">
+                <h4>Contato</h4>
+                <a href="https://wa.me/5511969531212" target="_blank"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+                <a href="#"><i class="fa-solid fa-envelope"></i> contato@techos.com.br</a>
+                <a href="#" target="_blank"><i class="fa-brands fa-instagram"></i> Instagram</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 TechOS Tecnologia LTDA. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- BOTÃO WHATSAPP FLUTUANTE -->
+    <a href="https://wa.me/5511969531212?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20TechOS%20e%20gostaria%20de%20saber%20mais%20sobre%20os%20servi%C3%A7os." class="btn-whatsapp-flutuante" target="_blank" title="Fale conosco">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
